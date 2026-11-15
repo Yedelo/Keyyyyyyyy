@@ -10,7 +10,7 @@ class CommonProperty<T> {
 }
 
 val license: String by project
-val javaVersion = JavaVersion.VERSION_25
+val javaVersion = JavaVersion.VERSION_1_8
 val fabricLoaderVersion by CommonProperty<String>()
 val oneconfigVersion by CommonProperty<String>()
 val modName by CommonProperty<String>()
